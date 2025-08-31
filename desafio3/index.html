@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Password</title>
+</head>
+<body>
+
+  <div class="card">
+      <h3 class="titulo">Ingresa el password</h3>
+      
+      <div class="inputs">
+          <select id="num1">
+         <option value="1">1</option>
+         <option value="2"> 2</option>
+         <option value="3"> 3</option>
+         <option value="4"> 4</option>
+         <option value="5"> 5</option> 
+         <option value="6"> 6</option>
+         <option value="7"> 7</option>
+         <option value="8"> 8</option>
+         <option value="9"> 9</option>
+        
+         </select>
+  
+          <select id="num2">
+         <option value="1">1</option>
+         <option value="2">2</option>
+         <option value="3">3</option>
+         <option value="4">4</option>
+         <option value="5">5</option> 
+         <option value="6">6</option>
+         <option value="7">7</option>
+         <option value="8">8</option>
+         <option value="9">9</option>
+         </select>
+  
+          <select id="num3">
+         <option value="1">1</option>
+         <option value="2">2</option>
+         <option value="3">3</option>
+         <option value="4">4</option>
+         <option value="5">5</option> 
+         <option value="6">6</option>
+         <option value="7">7</option>
+         <option value="8">8</option>
+         <option value="9">9</option>
+         </select>
+      </div>
+  
+      <button
+          onclick="
+            const v = num1.value + num2.value + num3.value;
+            const ok = (v==='911' || v==='714');
+            const m = document.getElementById('msg');
+            m.textContent = ok ? 'Password correcto' : 'Password incorrecto';
+            m.className = ok ? 'ok' : 'bad';
+          "
+        >Ingresar</button>
+      
+        <p id="msg" aria-live="polite"></p>
+
+  </div>
+    
+
+
+    <script src="./assets/css/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+body{
+    margin: 0px;
+}
+
+.tittle{
+    display: flex;
+    justify-content: center;
+}
+
+.container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+.items{
+    display: flex;
+    justify-content:space-around;
+}

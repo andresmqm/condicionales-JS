@@ -1,0 +1,18 @@
+body{
+    margin: 0 px;
+
+}
+
+
+.titulo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: brown;
+}
+.inputs{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+}
+

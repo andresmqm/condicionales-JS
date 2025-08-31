@@ -1,0 +1,31 @@
+body{
+    border: 0px;
+    margin: 0px;
+    padding: 0px;
+
+}
+
+.tittle{
+    display: flex;
+    justify-content: center;
+
+}
+
+.imgg{
+    display: flex;
+    justify-content: center;
+    padding: 100px;
+}
+
+input[type="checkbox"] {
+      display: none;
+    }
+
+    img {
+      cursor: pointer;
+      border: 2px solid transparent;
+    }
+
+    input[type="checkbox"]:checked + label img {
+      border: 2px solid red;
+    }
